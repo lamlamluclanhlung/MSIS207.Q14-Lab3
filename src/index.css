@@ -1,0 +1,29 @@
+:root { font-family: system-ui, sans-serif; line-height: 1.5; }
+
+.app { 
+  max-width: 960px; 
+  margin: 2rem auto; 
+  padding: 1rem; 
+  text-align: left;       
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+  gap: 1rem; 
+}
+
+.profile-avatar { border-radius: 50%; display: block; }
+.profile-card { padding: 1rem; border: 1px solid #ddd; border-radius: 12px; }
+.theme-light { background: #fff; }
+.theme-dark { background: #1e1e1e; color: #eee; }
+
+.card { background: #fafafa; border: 1px solid #e5e5e5; border-radius: 12px; padding: 1rem; }
+.card h3 { margin: 0 0 .5rem; }
+
+.panel { border: 1px dashed #bbb; padding: .75rem; border-radius: 8px; margin-bottom: .5rem; }
+
+.counter button { padding: .25rem .5rem; }
+
+.login label { display: block; margin: .5rem 0; }
+.login input { width: 100%; padding: .5rem; box-sizing: border-box; }
